@@ -99,7 +99,7 @@ export default function Contact() {
             </div>
 
             <a
-              href="/updated portfolio.pdf"
+              href={`${import.meta.env.BASE_URL}updated%20portfolio.pdf`}
               download="Ang_Zheng_Zhe_Resume.pdf"
               className="btn btn-primary resume-btn"
             >
